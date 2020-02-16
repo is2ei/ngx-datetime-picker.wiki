@@ -1,2 +1,3 @@
 - [Creating Libraries - Angular](https://angular.io/guide/creating-libraries)
 - [Pikaday/Pikaday](https://github.com/Pikaday/Pikaday)
+- [<input type="datetime-local">https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/datetime-local - HTML: Hypertext Markup Language | MDN]()
