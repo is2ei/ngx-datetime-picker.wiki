@@ -1,1 +1,2 @@
 - [Creating Libraries - Angular](https://angular.io/guide/creating-libraries)
+- [Pikaday/Pikaday](https://github.com/Pikaday/Pikaday)
